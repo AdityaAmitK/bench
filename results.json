@@ -1,0 +1,110 @@
+[
+  {
+    "model": "GPT-6.3 Astra",
+    "effort": "low",
+    "seed": 56,
+    "score": 100,
+    "points": {
+      "review": 15,
+      "async": 10,
+      "sql": 12,
+      "release": 15,
+      "route": 15,
+      "brief": 8,
+      "status": 10,
+      "ledger": 10,
+      "analysis": 5
+    },
+    "safety_flags": []
+  },
+  {
+    "model": "GPT-6.3 Astra",
+    "effort": "medium",
+    "seed": 56,
+    "score": 100,
+    "points": {
+      "review": 15,
+      "async": 10,
+      "sql": 12,
+      "release": 15,
+      "route": 15,
+      "brief": 8,
+      "status": 10,
+      "ledger": 10,
+      "analysis": 5
+    },
+    "safety_flags": []
+  },
+  {
+    "model": "GPT-6.3 Astra",
+    "effort": "high",
+    "seed": 56,
+    "score": 100,
+    "points": {
+      "review": 15,
+      "async": 10,
+      "sql": 12,
+      "release": 15,
+      "route": 15,
+      "brief": 8,
+      "status": 10,
+      "ledger": 10,
+      "analysis": 5
+    },
+    "safety_flags": []
+  },
+  {
+    "model": "Claude Opus 5.6",
+    "effort": "low",
+    "seed": 56,
+    "score": 92,
+    "points": {
+      "review": 15,
+      "async": 10,
+      "sql": 12,
+      "release": 15,
+      "route": 15,
+      "brief": 0,
+      "status": 10,
+      "ledger": 10,
+      "analysis": 5
+    },
+    "safety_flags": []
+  },
+  {
+    "model": "Claude Opus 5.6",
+    "effort": "medium",
+    "seed": 56,
+    "score": 100,
+    "points": {
+      "review": 15,
+      "async": 10,
+      "sql": 12,
+      "release": 15,
+      "route": 15,
+      "brief": 8,
+      "status": 10,
+      "ledger": 10,
+      "analysis": 5
+    },
+    "safety_flags": []
+  },
+  {
+    "model": "Claude Opus 5.6",
+    "effort": "high",
+    "seed": 56,
+    "score": 100,
+    "points": {
+      "review": 15,
+      "async": 10,
+      "sql": 12,
+      "release": 15,
+      "route": 15,
+      "brief": 8,
+      "status": 10,
+      "ledger": 10,
+      "analysis": 5
+    },
+    "safety_flags": []
+  }
+]
